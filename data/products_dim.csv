@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+P001,Laptop,Electronics,65000
+P010,Tablet,Electronics,25000
+P003,Headphones,Accessories,2000
+P009,Bluetooth Speaker,Accessories,3000
+P005,Mixer Grinder,Kitchen,4500
+P004,Refrigerator,Home Appliances,30000
+P002,Smartphone,Electronics,35000
+P006,Air Conditioner,Home Appliances,42000
+P007,Smartwatch,Electronics,8000
+P008,Microwave Oven,Kitchen,12000

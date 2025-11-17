@@ -1,0 +1,101 @@
+order_id,order_date,customer_id,customer_name,email,product_id,product_name,category,price,quantity,total_amount
+O1000,2025-11-28,C003,Rahul Verma,rahul.verma@example.com,P001,Laptop,Electronics,65000,3,195000
+O1001,2025-12-14,C007,Vivek Rao,vivek.rao@example.com,P010,Tablet,Electronics,25000,3,75000
+O1002,2025-07-08,C007,Vivek Rao,vivek.rao@example.com,P003,Headphones,Accessories,2000,1,2000
+O1003,2025-02-17,C006,Rina Das,rina.das@example.com,P009,Bluetooth Speaker,Accessories,3000,1,3000
+O1004,2025-04-19,C005,Suresh Patil,suresh.patil@example.com,P001,Laptop,Electronics,65000,1,65000
+O1005,2025-01-29,C001,Amit Singh,amit.singh@example.com,P001,Laptop,Electronics,65000,3,195000
+O1006,2025-03-28,C004,Neha Gupta,neha.gupta@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1007,2025-01-05,C002,Priya Sharma,priya.sharma@example.com,P010,Tablet,Electronics,25000,2,50000
+O1008,2025-01-29,C007,Vivek Rao,vivek.rao@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1009,2025-12-21,C006,Rina Das,rina.das@example.com,P010,Tablet,Electronics,25000,1,25000
+O1010,2025-09-02,C003,Rahul Verma,rahul.verma@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1011,2025-11-08,C006,Rina Das,rina.das@example.com,P002,Smartphone,Electronics,35000,2,70000
+O1012,2025-06-21,C003,Rahul Verma,rahul.verma@example.com,P009,Bluetooth Speaker,Accessories,3000,1,3000
+O1013,2025-05-09,C001,Amit Singh,amit.singh@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1014,2025-01-25,C004,Neha Gupta,neha.gupta@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1015,2025-09-03,C002,Priya Sharma,priya.sharma@example.com,P004,Refrigerator,Home Appliances,30000,2,60000
+O1016,2025-07-26,C005,Suresh Patil,suresh.patil@example.com,P006,Air Conditioner,Home Appliances,42000,2,84000
+O1017,2025-08-11,C001,Amit Singh,amit.singh@example.com,P003,Headphones,Accessories,2000,2,4000
+O1018,2025-11-09,C006,Rina Das,rina.das@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1019,2025-08-06,C002,Priya Sharma,priya.sharma@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1020,2025-09-08,C004,Neha Gupta,neha.gupta@example.com,P009,Bluetooth Speaker,Accessories,3000,3,9000
+O1021,2025-02-27,C003,Rahul Verma,rahul.verma@example.com,P006,Air Conditioner,Home Appliances,42000,2,84000
+O1022,2025-02-14,C006,Rina Das,rina.das@example.com,P004,Refrigerator,Home Appliances,30000,1,30000
+O1023,2025-03-01,C007,Vivek Rao,vivek.rao@example.com,P004,Refrigerator,Home Appliances,30000,1,30000
+O1024,2025-04-02,C001,Amit Singh,amit.singh@example.com,P009,Bluetooth Speaker,Accessories,3000,2,6000
+O1025,2025-07-04,C004,Neha Gupta,neha.gupta@example.com,P003,Headphones,Accessories,2000,2,4000
+O1026,2025-01-15,C002,Priya Sharma,priya.sharma@example.com,P003,Headphones,Accessories,2000,1,2000
+O1027,2025-06-24,C004,Neha Gupta,neha.gupta@example.com,P002,Smartphone,Electronics,35000,2,70000
+O1028,2025-05-29,C002,Priya Sharma,priya.sharma@example.com,P010,Tablet,Electronics,25000,3,75000
+O1029,2025-10-27,C006,Rina Das,rina.das@example.com,P010,Tablet,Electronics,25000,3,75000
+O1030,2025-11-02,C002,Priya Sharma,priya.sharma@example.com,P005,Mixer Grinder,Kitchen,4500,1,4500
+O1031,2025-05-30,C006,Rina Das,rina.das@example.com,P005,Mixer Grinder,Kitchen,4500,1,4500
+O1032,2025-10-18,C004,Neha Gupta,neha.gupta@example.com,P006,Air Conditioner,Home Appliances,42000,1,42000
+O1033,2025-12-18,C001,Amit Singh,amit.singh@example.com,P006,Air Conditioner,Home Appliances,42000,3,126000
+O1034,2025-04-27,C007,Vivek Rao,vivek.rao@example.com,P002,Smartphone,Electronics,35000,2,70000
+O1035,2025-04-12,C005,Suresh Patil,suresh.patil@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1036,2025-07-24,C003,Rahul Verma,rahul.verma@example.com,P007,Smartwatch,Electronics,8000,2,16000
+O1037,2025-07-29,C003,Rahul Verma,rahul.verma@example.com,P007,Smartwatch,Electronics,8000,3,24000
+O1038,2025-12-06,C004,Neha Gupta,neha.gupta@example.com,P003,Headphones,Accessories,2000,1,2000
+O1039,2025-01-11,C006,Rina Das,rina.das@example.com,P006,Air Conditioner,Home Appliances,42000,1,42000
+O1040,2025-03-27,C007,Vivek Rao,vivek.rao@example.com,P004,Refrigerator,Home Appliances,30000,1,30000
+O1041,2025-12-23,C003,Rahul Verma,rahul.verma@example.com,P008,Microwave Oven,Kitchen,12000,2,24000
+O1042,2025-05-21,C004,Neha Gupta,neha.gupta@example.com,P008,Microwave Oven,Kitchen,12000,3,36000
+O1043,2025-04-12,C006,Rina Das,rina.das@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1044,2025-10-20,C003,Rahul Verma,rahul.verma@example.com,P009,Bluetooth Speaker,Accessories,3000,1,3000
+O1045,2025-03-12,C006,Rina Das,rina.das@example.com,P008,Microwave Oven,Kitchen,12000,2,24000
+O1046,2025-02-01,C005,Suresh Patil,suresh.patil@example.com,P001,Laptop,Electronics,65000,1,65000
+O1047,2025-08-30,C006,Rina Das,rina.das@example.com,P007,Smartwatch,Electronics,8000,2,16000
+O1048,2025-09-21,C005,Suresh Patil,suresh.patil@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1049,2025-07-29,C001,Amit Singh,amit.singh@example.com,P004,Refrigerator,Home Appliances,30000,2,60000
+O1050,2025-01-16,C005,Suresh Patil,suresh.patil@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1051,2025-10-10,C007,Vivek Rao,vivek.rao@example.com,P003,Headphones,Accessories,2000,1,2000
+O1052,2025-08-11,C003,Rahul Verma,rahul.verma@example.com,P003,Headphones,Accessories,2000,2,4000
+O1053,2025-11-29,C007,Vivek Rao,vivek.rao@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1054,2025-09-11,C002,Priya Sharma,priya.sharma@example.com,P005,Mixer Grinder,Kitchen,4500,1,4500
+O1055,2025-11-06,C004,Neha Gupta,neha.gupta@example.com,P009,Bluetooth Speaker,Accessories,3000,2,6000
+O1056,2025-07-16,C007,Vivek Rao,vivek.rao@example.com,P010,Tablet,Electronics,25000,2,50000
+O1057,2025-12-21,C005,Suresh Patil,suresh.patil@example.com,P008,Microwave Oven,Kitchen,12000,1,12000
+O1058,2025-03-31,C001,Amit Singh,amit.singh@example.com,P002,Smartphone,Electronics,35000,2,70000
+O1059,2025-12-11,C003,Rahul Verma,rahul.verma@example.com,P004,Refrigerator,Home Appliances,30000,1,30000
+O1060,2025-02-21,C006,Rina Das,rina.das@example.com,P003,Headphones,Accessories,2000,3,6000
+O1061,2025-01-29,C002,Priya Sharma,priya.sharma@example.com,P007,Smartwatch,Electronics,8000,2,16000
+O1062,2025-06-30,C006,Rina Das,rina.das@example.com,P002,Smartphone,Electronics,35000,3,105000
+O1063,2025-12-02,C001,Amit Singh,amit.singh@example.com,P007,Smartwatch,Electronics,8000,1,8000
+O1064,2025-07-17,C001,Amit Singh,amit.singh@example.com,P007,Smartwatch,Electronics,8000,2,16000
+O1065,2025-08-30,C002,Priya Sharma,priya.sharma@example.com,P008,Microwave Oven,Kitchen,12000,1,12000
+O1066,2025-11-28,C003,Rahul Verma,rahul.verma@example.com,P001,Laptop,Electronics,65000,1,65000
+O1067,2025-08-16,C007,Vivek Rao,vivek.rao@example.com,P002,Smartphone,Electronics,35000,1,35000
+O1068,2025-01-05,C007,Vivek Rao,vivek.rao@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1069,2025-09-24,C002,Priya Sharma,priya.sharma@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1070,2025-02-26,C001,Amit Singh,amit.singh@example.com,P006,Air Conditioner,Home Appliances,42000,1,42000
+O1071,2025-10-28,C007,Vivek Rao,vivek.rao@example.com,P001,Laptop,Electronics,65000,2,130000
+O1072,2025-10-17,C004,Neha Gupta,neha.gupta@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1073,2025-07-10,C006,Rina Das,rina.das@example.com,P007,Smartwatch,Electronics,8000,3,24000
+O1074,2025-05-02,C006,Rina Das,rina.das@example.com,P007,Smartwatch,Electronics,8000,2,16000
+O1075,2025-02-05,C004,Neha Gupta,neha.gupta@example.com,P008,Microwave Oven,Kitchen,12000,3,36000
+O1076,2025-01-23,C002,Priya Sharma,priya.sharma@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1077,2025-02-12,C005,Suresh Patil,suresh.patil@example.com,P003,Headphones,Accessories,2000,2,4000
+O1078,2025-06-01,C006,Rina Das,rina.das@example.com,P008,Microwave Oven,Kitchen,12000,1,12000
+O1079,2025-04-29,C004,Neha Gupta,neha.gupta@example.com,P001,Laptop,Electronics,65000,1,65000
+O1080,2025-05-11,C007,Vivek Rao,vivek.rao@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1081,2025-12-01,C003,Rahul Verma,rahul.verma@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1082,2025-01-30,C002,Priya Sharma,priya.sharma@example.com,P010,Tablet,Electronics,25000,3,75000
+O1083,2025-05-14,C007,Vivek Rao,vivek.rao@example.com,P002,Smartphone,Electronics,35000,3,105000
+O1084,2025-06-20,C007,Vivek Rao,vivek.rao@example.com,P004,Refrigerator,Home Appliances,30000,1,30000
+O1085,2025-12-27,C005,Suresh Patil,suresh.patil@example.com,P005,Mixer Grinder,Kitchen,4500,2,9000
+O1086,2025-03-19,C003,Rahul Verma,rahul.verma@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1087,2025-07-14,C001,Amit Singh,amit.singh@example.com,P008,Microwave Oven,Kitchen,12000,2,24000
+O1088,2025-11-24,C005,Suresh Patil,suresh.patil@example.com,P004,Refrigerator,Home Appliances,30000,1,30000
+O1089,2025-05-05,C004,Neha Gupta,neha.gupta@example.com,P007,Smartwatch,Electronics,8000,3,24000
+O1090,2025-02-03,C003,Rahul Verma,rahul.verma@example.com,P007,Smartwatch,Electronics,8000,1,8000
+O1091,2025-08-16,C002,Priya Sharma,priya.sharma@example.com,P008,Microwave Oven,Kitchen,12000,1,12000
+O1092,2025-09-03,C002,Priya Sharma,priya.sharma@example.com,P008,Microwave Oven,Kitchen,12000,1,12000
+O1093,2025-07-30,C006,Rina Das,rina.das@example.com,P003,Headphones,Accessories,2000,1,2000
+O1094,2025-04-20,C004,Neha Gupta,neha.gupta@example.com,P002,Smartphone,Electronics,35000,1,35000
+O1095,2025-12-18,C004,Neha Gupta,neha.gupta@example.com,P008,Microwave Oven,Kitchen,12000,1,12000
+O1096,2025-03-03,C005,Suresh Patil,suresh.patil@example.com,P004,Refrigerator,Home Appliances,30000,3,90000
+O1097,2025-08-26,C007,Vivek Rao,vivek.rao@example.com,P005,Mixer Grinder,Kitchen,4500,3,13500
+O1098,2025-09-11,C001,Amit Singh,amit.singh@example.com,P007,Smartwatch,Electronics,8000,3,24000
+O1099,2025-03-09,C007,Vivek Rao,vivek.rao@example.com,P007,Smartwatch,Electronics,8000,1,8000
